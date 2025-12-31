@@ -1,0 +1,72 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "C:/Users/A/DevEcoStudioProjects/TrashManage/AppScope/key/myhd.p12",
+          "storePassword": "0000001A75BB770977B74EFA10BB458CFD13ED7EDC6F9938A0D454ADA89DAF58A8744CDFCF3BFEDC5FC3",
+          "keyAlias": "myhd",
+          "keyPassword": "0000001A24E0DF6750B1417304FBF58311AFD1D5037C3E8B3407EA3CDCF75D7F1CBFEB2D8D2CE1CD4D4F",
+          "signAlg": "SHA256withECDSA",
+          "profile": "C:/Users/A/DevEcoStudioProjects/TrashManage/AppScope/key/垃圾分类管家-发布Release.p7b",
+          "certpath": "C:/Users/A/DevEcoStudioProjects/TrashManage/AppScope/key/myhdRelease.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "5.1.1(19)",
+        "compatibleSdkVersion": "5.0.5(17)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "module_product_share",
+      "srcPath": "./ohos_agcit/agcit_huawei_comprehensive_mall_module_product_share/module_product_share"
+    },
+    {
+      "name": "feed_back",
+      "srcPath": "./ohos_agcit/agcit_huawei_exam_feed_back/feed_back"
+    },
+    {
+      "name": "aggregated_login",
+      "srcPath": "./ohos_agcit/agcit_huawei_common_login/aggregated_login"
+    },
+    {
+      "name": "check_app_update",
+      "srcPath": "./ohos_agcit/agcit_huawei_enterprise_recruitment_check_app_update/check_app_update"
+    }
+  ]
+}

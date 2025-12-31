@@ -1,0 +1,165 @@
+{
+  "routerMap": [
+    {
+      "name": "Home",
+      "pageSourceFile": "src/main/ets/pages/Home/index.ets",
+      "buildFunction": "HomeBuilder",
+      "data": {
+        "description" : "Home"
+      }
+    },
+    {
+      "name": "Layout",
+      "pageSourceFile": "src/main/ets/pages/Layout.ets",
+      "buildFunction": "LayoutBuilder",
+      "data": {
+        "description" : "this is Layout"
+      }
+    },
+
+    {
+      "name": "search",
+      "pageSourceFile": "src/main/ets/pages/Home/search.ets",
+      "buildFunction": "searchBuilder",
+      "data": {
+        "description" : "this is search"
+      }
+    },
+    {
+      "name": "ganlaji",
+      "pageSourceFile": "src/main/ets/pages/Home/ganlaji.ets",
+      "buildFunction": "ganlajiBuilder",
+      "data": {
+        "description" : "this is ganlaji"
+      }
+    },
+    {
+      "name": "shilaji",
+      "pageSourceFile": "src/main/ets/pages/Home/shilaji.ets",
+      "buildFunction": "shilajiBuilder",
+      "data": {
+        "description" : "this is shilaji"
+      }
+    },
+    {
+      "name": "youhai",
+      "pageSourceFile": "src/main/ets/pages/Home/youhai.ets",
+      "buildFunction": "youhaiBuilder",
+      "data": {
+        "description" : "this is youhai"
+      }
+    },
+    {
+      "name": "kehuishou",
+      "pageSourceFile": "src/main/ets/pages/Home/kehuishou.ets",
+      "buildFunction": "kehuishouBuilder",
+      "data": {
+        "description" : "this is kehuishou"
+      }
+    },
+    {
+      "name": "position",
+      "pageSourceFile": "src/main/ets/pages/Home/position.ets",
+      "buildFunction": "positionBuilder",
+      "data": {
+        "description" : "this is Layout"
+      }
+    },
+    {
+      "name": "CameraMainA",
+      "pageSourceFile": "src/main/ets/pages/Home/CameraMainA.ets",
+      "buildFunction": "CameraMainABuilder",
+      "data": {
+        "description" : "CameraMainA"
+      }
+    },
+    {
+      "name": "SelectPhoto",
+      "pageSourceFile": "src/main/ets/pages/Home/images.ets",
+      "buildFunction": "SelectPhotoBuilder",
+      "data": {
+        "description" : "SelectPhoto"
+      }
+    },
+    {
+      "name": "ImageRecognitionResult",
+      "pageSourceFile": "src/main/ets/pages/Home/ImageRecognitionResult.ets",
+      "buildFunction": "ImageRecognitionResultBuilder",
+      "data": {
+        "description" : "ImageRecognitionResult"
+      }
+    },
+    {
+      "name": "MyAddress",
+      "pageSourceFile": "src/main/ets/pages/Mine/MyAddress.ets",
+      "buildFunction": "MyAddressBuilder",
+      "data": {
+        "description" : "this is MyAddress"
+      }
+    },
+    {
+      "name": "AnswerTest",
+      "pageSourceFile": "src/main/ets/pages/Home/AnswerTest.ets",
+      "buildFunction": "AnswerTestBuilder",
+      "data": {
+        "description" : "this is AnswerTest"
+      }
+    },
+    {
+      "name": "MyOrder",
+      "pageSourceFile": "src/main/ets/pages/Mine/MyOrder.ets",
+      "buildFunction": "MyOrderBuilder",
+      "data": {
+        "description" : "this is MyOrder"
+      }
+    },
+    {
+      "name": "adddizhi",
+      "pageSourceFile": "src/main/ets/pages/Mine/adddizhi.ets",
+      "buildFunction": "adddizhiBuilder",
+      "data": {
+        "description" : "this is adddizhi"
+      }
+    },
+    {
+      "name": "AboutUs",
+      "pageSourceFile": "src/main/ets/pages/Mine/AboutUs.ets",
+      "buildFunction": "AboutUsBuilder",
+      "data": {
+        "description" : "this is AboutUs"
+      }
+    },
+    {
+      "name": "FirstPage",
+      "pageSourceFile": "src/main/ets/pages/FirstPage.ets",
+      "buildFunction": "FirstPageBuilder",
+      "data": {
+        "description" : "this is FirstPage"
+      }
+    },
+    {
+      "name": "yonghu",
+      "pageSourceFile": "src/main/ets/pages/Mine/yonghu.ets",
+      "buildFunction": "yonghuBuilder",
+      "data": {
+        "description" : "this is yonghu"
+      }
+    },
+    {
+      "name": "yinsi",
+      "pageSourceFile": "src/main/ets/pages/Mine/yinsi.ets",
+      "buildFunction": "yinsiBuilder",
+      "data": {
+        "description" : "this is yinsi"
+      }
+    },
+    {
+      "name": "Mine",
+      "pageSourceFile": "src/main/ets/pages/Mine/index.ets",
+      "buildFunction": "MineBuilder",
+      "data": {
+        "description" : "Mine"
+      }
+    }
+  ]
+}

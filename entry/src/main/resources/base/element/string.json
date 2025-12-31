@@ -1,0 +1,60 @@
+{
+  "string": [
+    {
+      "name": "mob_qq_appid",
+      "value": "qq_appid"
+    },
+    {
+      "name": "mob_qq_appKey",
+      "value": "qq_appKey"
+    },
+    {
+      "name": "mob_appid",
+      "value": "appid"
+    },
+    {
+      "name": "mob_appKey",
+      "value": "appKey"
+    },
+    {
+      "name": "mob_wx_appid",
+      "value": "wx_appid"
+    },
+    {
+      "name": "mob_wx_appKey",
+      "value": "wx_appKey"
+    },
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "垃圾分类管家"
+    },
+    {
+      "name": "camera_permission_reason",
+      "value": "需要相机权限进行照片上传"
+    },
+    {
+      "name": "read_media_permission_reason",
+      "value": "需要访问相册进行图片上传"
+    },
+    {
+      "name": "write_media_permission_reason",
+      "value": "需要拍照进行照片上传"
+    },
+    {
+      "name": "input_monitoring_permission_reason",
+      "value": "用于编辑文档时调出输入法"
+    },
+    {
+      "name": "microphone_permission_reason",
+      "value": "需要麦克风权限进行录音"
+    }
+  ]
+}
